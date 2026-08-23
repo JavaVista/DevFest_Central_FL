@@ -1,10 +1,11 @@
 import 'dart:math';
 
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:devfestfl/home/session.dart';
 import 'package:devfestfl/schedule/session_detail.dart';
 import 'package:devfestfl/utils/tools.dart';
 import 'package:flutter/material.dart';
+
+import 'package:devfestfl/universal/custom_image.dart';
 
 class SessionList extends StatelessWidget {
   final List<Session> allSessions;
@@ -50,11 +51,9 @@ class SessionList extends StatelessWidget {
             ),
             leading: Hero(
               tag: allSessions[index].sessionId,
-              child: CircleAvatar(
+              child: CustomAvatarImage(
                 radius: 30,
-                backgroundColor: Colors.white,
-                backgroundImage:
-                    CachedNetworkImageProvider(allSessions[index].speakerImage),
+                imageUrl: allSessions[index].speakerImage,
               ),
             ),
             title: RichText(

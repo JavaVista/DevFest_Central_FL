@@ -50,79 +50,78 @@ List<Sponsor> sponsors = [
   Sponsor(
     name: "Google Developer Groups",
     image:
-        "https://developers.google.com/community/gdg/images/logo-lockup-gdg-horizontal.png",
+        "https://developers.google.com/static/community/gdg/images/logo-lockup-gdg-horizontal.png",
     desc: "Platinum Sponsor",
     url: 'https://developers.google.com/community/gdg/',
   ),
   Sponsor(
     name: "Neoware Studios",
-    image: "https://devfestflorida.org/images/logos/STUDIOSLOGO_WITHTM.png",
+    image: "https://raw.githubusercontent.com/gdg-central-florida/assets/main/neoware_studios.png",
     desc: "Platinum Sponsor",
     url: 'https://www.neowarestudios.com/',
   ),
   Sponsor(
     name: "Capgemini",
     image:
-        "https://www.capgemini.com/wp-content/uploads/2017/10/capgemini_logo_hi-resolution.jpg?w=300",
+        "https://www.capgemini.com/wp-content/uploads/2023/04/Capgemini_Logo.png",
     desc: "Silver Sponsor",
     url: 'https://www.capgemini.com/',
   ),
   Sponsor(
     name: "TEKsystems",
     image:
-        "https://www.premiertalentpartners.com/wp-content/uploads/2018/11/teksystems-logo.jpg",
+        "https://www.teksystems.com/-/media/teksystems/images/logos/teksystems-logo-red-black.png",
     desc: "Silver Sponsor",
     url: 'https://www.teksystems.com/',
   ),
   Sponsor(
     name: "Women Techmakers",
     image:
-        "https://media.licdn.com/dms/image/C510BAQETwAo-7dXL0A/company-logo_400_400/0?e=1580342400&v=beta&t=3IWqGcAajpul9FA8fozX6PTBQcRJra9TAWutiuSFWow",
+        "https://www.womentechmakers.com/static/images/wtm-logo.png",
     desc: "Copper Sponsor",
     url: 'https://www.womentechmakers.com/',
   ),
   Sponsor(
     name: "DataPsy",
-    image: "https://devfestflorida.org/images/logos/datapsy.png",
+    image: "https://raw.githubusercontent.com/gdg-central-florida/assets/main/datapsy.png",
     desc: "Copper Sponsor",
     url: 'http://www.datapsy.com/',
   ),
   Sponsor(
     name: "Atlantic.Net",
-    image: "https://devfestflorida.org/images/logos/atlantic-net.png",
+    image: "https://www.atlantic.net/wp-content/uploads/atlanticnet-logo-dark.png",
     desc: "Copper Sponsor",
     url: 'https://www.atlantic.net/',
   ),
   Sponsor(
     name: "Flutter Developers Group",
-    image: "https://devfestflorida.org/images/logos/flutterdevs.jpg",
+    image: "https://storage.googleapis.com/cms-storage-bucket/70760ba054316e5baa7e.png",
     desc: "Community Partner",
-    url: 'https://www.meetup.com/flutterdevs/',
+    url: 'https://flutter.dev',
   ),
   Sponsor(
     name: "Thunder Nerds",
-    image:
-        "http://thundernerdshoo.com/wp-content/uploads/2016/05/thunder-nerds-rule.png",
+    image: "https://raw.githubusercontent.com/gdg-central-florida/assets/main/thunder_nerds.png",
     desc: "Community Partner",
     url: 'https://www.thundernerds.io/',
   ),
   Sponsor(
     name: "Google Developers",
     image:
-        "https://www.dicoding.com/blog/wp-content/uploads/2018/11/Google-Developer-Challenge.png",
+        "https://developers.google.com/static/site-assets/images/share/default-dev.png",
     desc: "Community Partner",
     url: 'https://developers.google.com/',
   ),
   Sponsor(
     name: "Orlando Devs",
-    image: "https://devfestflorida.org/images/logos/odevs.png",
+    image: "https://orlandodevs.com/images/logo.png",
     desc: "Community Partner",
     url: 'https://orlandodevs.com/',
   ),
   Sponsor(
     name: "JetBrains",
     image:
-        "https://pbs.twimg.com/profile_images/675318355075682304/U5Dp5_C2_400x400.png",
+        "https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.png",
     desc: "Community Partner",
     url: 'https://www.jetbrains.com/',
   ),

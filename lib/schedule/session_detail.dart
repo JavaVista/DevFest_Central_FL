@@ -1,6 +1,5 @@
 import 'dart:math';
 
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:devfestfl/home/session.dart';
 import 'package:devfestfl/home/speaker.dart';
 import 'package:devfestfl/universal/dev_scaffold.dart';
@@ -8,6 +7,8 @@ import 'package:devfestfl/utils/tools.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
+
+import 'package:devfestfl/universal/custom_image.dart';
 
 class SessionDetail extends StatelessWidget {
   static const String routeName = "/session_detail";
@@ -73,12 +74,9 @@ class SessionDetail extends StatelessWidget {
               Center(
                 child: Hero(
                   tag: session.speakerImage,
-                  child: CircleAvatar(
+                  child: CustomAvatarImage(
                     radius: 100.0,
-                    backgroundColor: Colors.white,
-                    backgroundImage: CachedNetworkImageProvider(
-                      session.speakerImage,
-                    ),
+                    imageUrl: session.speakerImage,
                   ),
                 ),
               ),

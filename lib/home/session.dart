@@ -94,9 +94,9 @@ class Session {
 const desc = "Presentation TBD";
 const activity = "Community Room - Get your badge, coffee and meet new friends";
 const peopleImage =
-    "https://icon-library.net//images/users-icon-png/users-icon-png-8.jpg";
+    "https://raw.githubusercontent.com/gdg-central-florida/assets/main/people_icon.png";
 const personImage =
-    "https://icon-library.net//images/user-icon-png-transparent/user-icon-png-transparent-27.jpg";
+    "https://raw.githubusercontent.com/gdg-central-florida/assets/main/person_icon.png";
 const contentLevel = "All Skills";
 const communityRoom = "Community Room";
 const webRoom = "Mythical Web 🕸";
@@ -115,8 +115,7 @@ List<Session> sessions = [
     contentLevel: contentLevel,
     sessionImage: "",
     sessionLink: "",
-    speakerImage:
-        "https://icon-library.net//images/registration-icon/registration-icon-3.jpg",
+    speakerImage: peopleImage,
     speakerName: "Hi and Welcome 🙋‍♀️🙋🏿‍♂️!",
     speakerDesc: "Welcome to DevFest Florida",
     speakerInfo: "",
@@ -281,8 +280,7 @@ Session(
   sessionTitle: "Break for Lunch",
   sessionDesc: activity,
   contentLevel: contentLevel,
-  speakerImage:
-      "https://icon-library.net//images/lunch-icon-png/lunch-icon-png-11.jpg",
+  speakerImage: peopleImage,
   speakerName: "Lunch",
   speakerDesc: "Lunch provided by DevFest Florida",
   track: "other",
@@ -466,8 +464,7 @@ Session(
   sessionTitle: "Snack break 🍪🍹☕️",
   sessionDesc: desc,
   contentLevel: contentLevel,
-  speakerImage:
-      "https://icon-library.net//images/hot-coffee-icon/hot-coffee-icon-17.jpg",
+  speakerImage: peopleImage,
   speakerName: "Break",
   speakerDesc: "Snack break provided by DevFest Florida",
   track: "other",
@@ -615,8 +612,7 @@ Session(
     sessionDesc:
         "After Party:\nThe after party will immediately follow the conference",
     contentLevel: contentLevel,
-    speakerImage:
-        "https://icon-library.net//images/disco-icon/disco-icon-18.jpg",
+    speakerImage: peopleImage,
     speakerName: "Let's have some magical fun!",
     speakerDesc: "After Party",
     track: "other",

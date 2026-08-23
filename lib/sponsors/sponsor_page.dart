@@ -1,12 +1,13 @@
 import 'dart:math';
 
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:devfestfl/home/sponsor.dart';
 import 'package:devfestfl/universal/dev_scaffold.dart';
 import 'package:devfestfl/utils/tools.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
+
+import 'package:devfestfl/universal/custom_image.dart';
 
 class SponsorPage extends StatelessWidget {
   static const String routeName = "/sponsor";
@@ -49,10 +50,10 @@ class SponsorPage extends StatelessWidget {
                           height: MediaQuery.of(context).size.height * 0.3,
                           width: MediaQuery.of(context).size.width * 0.4,
                         ),
-                        child: CachedNetworkImage(
+                        child: CustomNetworkImage(
                           fit: BoxFit.contain,
                           imageUrl: sponsors[index].image,
-                          //placeholder: (context, url) => CircularProgressIndicator(),
+                          fallbackAsset: 'assets/images/devfest_fl.png',
                         ),
                       ),
                       const SizedBox(

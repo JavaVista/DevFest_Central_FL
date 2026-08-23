@@ -11,7 +11,7 @@ class FaqPage extends StatelessWidget {
   Widget build(BuildContext context) {
     final controller = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..loadRequest(Uri.parse("https://devfestflorida.org/faq"));
+      ..loadRequest(Uri.parse("https://devfestflorida.com/blog"));
 
     return DevScaffold(
       title: "FAQ",

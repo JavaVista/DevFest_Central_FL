@@ -1,12 +1,13 @@
 import 'dart:math';
 
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:devfestfl/home/team.dart';
 import 'package:devfestfl/universal/dev_scaffold.dart';
 import 'package:devfestfl/utils/tools.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
+
+import 'package:devfestfl/universal/custom_image.dart';
 
 class TeamPage extends StatelessWidget {
   static const String routeName = "/team";
@@ -68,7 +69,7 @@ class TeamPage extends StatelessWidget {
                         height: MediaQuery.of(context).size.height * 0.2,
                         width: MediaQuery.of(context).size.width * 0.3,
                       ),
-                      child: CachedNetworkImage(
+                      child: CustomNetworkImage(
                         fit: BoxFit.cover,
                         imageUrl: teams[index].image,
                       ),

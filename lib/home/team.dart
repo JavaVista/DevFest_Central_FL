@@ -24,7 +24,7 @@ class Team {
   String desc;
   String job;
   String image;
-  String speciality;
+  String specialty;
   String twitterUrl;
   String linkedinUrl;
   String githubUrl;
@@ -36,7 +36,7 @@ class Team {
     required this.desc,
     required this.job,
     required this.image,
-    required this.speciality,
+    required this.specialty,
     required this.twitterUrl,
     required this.linkedinUrl,
     required this.githubUrl,
@@ -49,7 +49,7 @@ class Team {
     desc = json['desc'] ?? '',
     job = json['job'] ?? '',
     image = json['image'] ?? '',
-    speciality = json['speciality'] ?? '',
+    specialty = json['specialty'] ?? json['speciality'] ?? '',
     twitterUrl = json['twitter_url'] ?? '',
     linkedinUrl = json['linkedin_url'] ?? '',
     githubUrl = json['github_url'] ?? '' {
@@ -63,7 +63,7 @@ class Team {
     data['desc'] = desc;
     data['job'] = job;
     data['image'] = image;
-    data['speciality'] = speciality;
+    data['specialty'] = specialty;
     data['twitter_url'] = twitterUrl;
     data['linkedin_url'] = linkedinUrl;
     data['github_url'] = githubUrl;
@@ -78,9 +78,8 @@ List<Team> teams = [
     name: "Hendrix Tavarez",
     desc: "Lead Organizer",
     job: "Lead Organizer",
-    speciality: "Organization",
-    //contribution: "Google CEO",
-    image: "https://devfestflorida.org/images/people/hendrix_tavarez.jpg",
+    specialty: "Organization",
+    image: "https://avatars.githubusercontent.com/u/846879?v=4",
     twitterUrl: "https://twitter.com/htavarez",
     linkedinUrl: "https://www.linkedin.com/in/hendrixtavarez",
     githubUrl: "https://github.com/lockerfish",
@@ -90,21 +89,19 @@ List<Team> teams = [
     name: "Michael Rosario",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Logistics and travels",
-    //contribution: "Logistics and travels",
-    image: "https://devfestflorida.org/images/people/michael_rosario.jpg",
+    specialty: "Logistics and travels",
+    image: "https://avatars.githubusercontent.com/u/1184335?v=4",
     twitterUrl: "https://twitter.com/michaelrosario",
     linkedinUrl: "https://www.linkedin.com/in/michaelprosario",
-    githubUrl: "https://github.com/",
+    githubUrl: "https://github.com/michaelprosario",
   ),
   Team(
     id: 3,
     name: "Siva G",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Founder",
-    //contribution: "Founder",
-    image: "https://devfestflorida.org/images/people/siva_g.jpg",
+    specialty: "Founder",
+    image: "https://raw.githubusercontent.com/gdg-central-florida/assets/main/siva_g.jpg",
     twitterUrl: "https://twitter.com/devfestfl/",
     linkedinUrl: "https://www.linkedin.com/company/devfestflorida/",
     githubUrl: "https://github.com/",
@@ -114,9 +111,8 @@ List<Team> teams = [
     name: "Christi Kapp",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Logistics",
-    //contribution: "Logistics",
-    image: "https://devfestflorida.org/images/people/christi_kapp.png",
+    specialty: "Logistics",
+    image: "https://raw.githubusercontent.com/gdg-central-florida/assets/main/christi_kapp.png",
     twitterUrl: "https://twitter.com/devfestfl/",
     linkedinUrl: "https://www.linkedin.com/in/artinmotionllc/",
     githubUrl: "https://github.com/",
@@ -126,33 +122,30 @@ List<Team> teams = [
     name: "Anita Kirkovska",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Logistics",
-    //contribution: "Logistics",
-    image: "https://devfestflorida.org/images/people/anita_kirkovska.jpg",
+    specialty: "Logistics",
+    image: "https://avatars.githubusercontent.com/u/10834375?v=4",
     twitterUrl: "https://twitter.com/anitakirkovska",
     linkedinUrl: "https://www.linkedin.com/in/anitakirkovska",
-    githubUrl: "https://github.com/",
+    githubUrl: "https://github.com/anitakirkovska",
   ),
   Team(
     id: 6,
     name: "Marina Trajkovska",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Logistics",
-    //contribution: "Logistics",
-    image: "https://devfestflorida.org/images/people/marina_trajkovska.jpg",
+    specialty: "Logistics",
+    image: "https://avatars.githubusercontent.com/u/16147497?v=4",
     twitterUrl: "https://twitter.com/marinatrajk",
     linkedinUrl: "https://www.linkedin.com/in/marinatrajk/",
-    githubUrl: "https://github.com/",
+    githubUrl: "https://github.com/marinatrajk",
   ),
   Team(
     id: 7,
     name: "Javier Carrion",
     desc: "Organizer",
     job: "Organizer",
-    speciality: "Social",
-    //contribution: "Social",
-    image: "https://devfestflorida.org/images/people/javier_carrion.jpg",
+    specialty: "Social",
+    image: "https://avatars.githubusercontent.com/u/3953086?v=4",
     twitterUrl: "https://twitter.com/seetechnologic",
     linkedinUrl: "https://www.linkedin.com/in/technologic/",
     githubUrl: "https://github.com/JavaVista",
