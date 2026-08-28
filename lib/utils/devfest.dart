@@ -3,8 +3,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class Devfest {
   static const String appName = "Devfestcentfl";
-  static const String appVersion = "Version 2.0.4";
-  static const int appVersionCode = 14;
+  static const String appVersion = "Version 2.0.5";
+  static const int appVersionCode = 15;
   static const String appColor = "#ffd7167";
   static Color primaryAppColor = Colors.white;
   static Color secondaryAppColor = Colors.black;
